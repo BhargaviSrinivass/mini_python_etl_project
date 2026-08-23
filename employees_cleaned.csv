@@ -1,0 +1,10 @@
+emp_id,name,department,salary,bonus,hire_date,annual_salary,salary_category
+1,  Rahul  ,IT,75000,5000.0,2024-06-15,900000,High
+2,Priya,HR,52000,,2025-01-10,624000,Medium
+3, Anjali ,IT,68000,3000.0,2024-03-20,816000,Medium
+4,Kiran,Sales,45000,,2023-11-05,540000,Low
+5,Sneha,HR,60000,6000.0,2025-02-18,720000,Medium
+6,Rahul,IT,75000,5000.0,2024-06-15,900000,High
+7,Arjun,Sales,58000,4000.0,2025-04-12,696000,Medium
+8,Meera,Unknown,58000,2500.0,2024-09-30,696000,Medium
+10, Priya ,HR,52000,,2025-01-10,624000,Medium
